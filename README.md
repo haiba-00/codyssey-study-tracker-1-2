@@ -2,6 +2,9 @@
 
 책 제목, 저자, 독서 상태, 별점과 감상을 관리하는 개인 독서 기록 SPA입니다. React 상태와 이벤트가 검색, 미리보기, 저장 결과에 반영됩니다.
 
+- **배포 사이트** [책갈피 열기](https://codyssey-reading-1-2-7b31a.web.app)
+- **실제 배포 검증** [CRUD 실행 화면과 결과](docs/live-verification.md)
+
 ## 실행 방법
 
 Node.js 20 이상과 pnpm을 사용합니다.
@@ -106,7 +109,7 @@ Firebase 프로젝트를 선택한 후 환경변수를 설정하고 다음 명�
 
 ~~~bash
 pnpm build
-firebase deploy --only firestore:rules,hosting --project YOUR_PROJECT_ID
+firebase deploy --only auth,firestore:rules,hosting --project YOUR_PROJECT_ID
 ~~~
 
 .env와 .env.*는 Git에서 제외합니다. .env.example에는 빈 값만 제공합니다. Firebase 웹 설정은 빌드 시 클라이언트에 포함되므로 접근 제어는 Firestore 규칙으로 적용합니다. 배포 환경에는 별도로 환경변수를 설정해야 합니다. 익명 로그인과 Firestore 설정도 필요합니다.
